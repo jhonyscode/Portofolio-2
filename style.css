@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #1f2933;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+    background: #1e3a8a;
+    color: white;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 36px;
+    height: 36px;
+    background: #3b82f6;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hamburger {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%; /* Hapus padding atas/bawah agar gambar bisa menempel */
+    background: radial-gradient(circle at top right, #3b82f6, #1e3a8a); /* Gradien lebih mirip referensi */
+    color: white;
+    height: 450px; /* Tentukan tinggi tetap agar proporsi terjaga */
+    position: relative;
+    overflow: hidden; /* Agar elemen yang keluar tidak membuat scrollbar */
+}
+
+.hero-img{
+    align-self: flex-end;
+    display: flex;
+}
+
+.hero-img img {
+    width: 420px; /* Ukuran jauh lebih besar sesuai referensi */
+    height: auto;
+    display: block;
+}
+
+.hero-text {
+    z-index: 2; /* Agar teks berada di depan bayangan gambar jika ada */
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 56px;
+    font-weight: 800;
+    text-shadow: 2px 4px 10px rgba(0,0,0,0.3); /* Shadow seperti di referensi */
+}
+
+.hero-text p {
+    font-size: 20px;
+    opacity: 0.9;
+    margin: 10px 0 30px;
+}
+
+.hero-text button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 25px;
+    background: white;
+    color: #1e3a8a;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+
+/* SECTIONS */
+section {
+    padding: 60px 10%;
+    background: white;
+    margin-bottom: 20px;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* SKILLS */
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #f1f5f9;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* CONTACT */
+.contact p {
+    text-align: center;
+    margin: 8px 0;
+}
+
+/* FOOTER */
+footer {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 16px;
+}
+
+/* RESPONSIVE UPDATE */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        height: auto;
+        padding-top: 50px;
+        text-align: center;
+    }
+
+    .hero-img {
+        width: 100%;
+        margin-top: -50px;
+    }
+
+    .hero-img img{
+        width: 100%; /* Mengikuti lebar layar */
+        max-width: 350px;
+        margin: 0 auto;
+    }
+
+    .hero-text {
+        order: 2; /* Teks pindah ke bawah gambar */
+        padding-bottom: 40px;
+    }
+
+    .hero-text h1{
+        font-size: 38px;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        right: 20px;
+        background: #1e3a8a;
+        flex-direction: column;
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    nav a {
+        margin: 10px 0;
+    }
+
+    .hamburger {
+        display: block;
+    }
+}
